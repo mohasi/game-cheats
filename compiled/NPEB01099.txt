@@ -8,9 +8,10 @@ mode: once
 w32 016A8F78 60000000 working-val=4875E984:1,F8810FD0:1
 
 name: Infinite Ammo
+score BLES01667 02.04: 75 1+ 0-
 author: vosman
 mode: once
-w32 016A4360 7D3F0214
+w32 016A4360 7D3F0214 working-val=388000B0:1
 
 name: Infinite HP
 score BLES01667 02.04: 75 1+ 0-
