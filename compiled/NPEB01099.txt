@@ -14,10 +14,10 @@ mode: once
 w32 016A4360 7D3F0214 working-val=388000B0:1
 
 name: Infinite HP
-score BLES01667 02.04: 75 1+ 0-
+score BLES01667 02.04: 83 2+ 0-
 author: vosman
 mode: once
-w32 011D6F14 B0BE005A working-val=409E000C:1
+w32 011D6F14 B0BE005A working-val=409E000C:2
 
 name: AoB Money 999999999 After Pickup + Steal
 score BLES01668 02.00: 25 0+ 1-
