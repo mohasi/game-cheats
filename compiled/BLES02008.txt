@@ -80,6 +80,7 @@ w32 00B59A44 48081746
 w32 00081740 48B59A32
 
 name: Max Gold On buy
+score BLUS31402 01.01: 25 0+ 1-
 author: Hiei-YYH
 mode: once
 w32 0032D25C 607E0000
