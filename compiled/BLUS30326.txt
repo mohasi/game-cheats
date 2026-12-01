@@ -1,6 +1,7 @@
 # G.I. Joe The Rise Of Cobra
 
 name: Infinite HP Man
+score BLUS30326 01.00: 25 0+ 1-
 author: CodeFreak/PS3UserCheat
 mode: once
 w32 3712E90C 3F800000
