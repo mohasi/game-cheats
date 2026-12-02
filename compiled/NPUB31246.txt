@@ -35,10 +35,10 @@ mode: once
 w32 0177D578 60000000 working-val=6463CDF3:1
 
 name: Max + Infinite Breath
-score BLES01882 01.04: 75 1+ 0-
+score BLES01882 01.04: 83 2+ 0-
 author: FBML
 mode: once
-w32 0177881C C0090084 working-val=6463C584:1
+w32 0177881C C0090084 working-val=6463C584:2
 
 name: Max + Infinite Player Ship Resistance
 author: FBML
@@ -98,12 +98,12 @@ w32 01DF9AA0 D3FF00D8
 w32 01DF9AA4 C009FA90
 
 name: Max Money + Cargo + Resources + Ammo On Gain
-score BLES01882 01.04: 75 1+ 0-
+score BLES01882 01.04: 83 2+ 0-
 score BLUS31193 01.04: 25 0+ 1-
 author: FBML
 mode: once
-w32 01CF6CF0 60000000 working-val=7FA3EB78:1
-w32 01CF6D48 60000000 working-val=7FA3EB78:1
+w32 01CF6CF0 60000000 working-val=7FA3EB78:2
+w32 01CF6D48 60000000 working-val=7FA3EB78:2
 
 name: Infinite Money + Cargo + Resources + Ammo After Use
 author: FBML
@@ -146,11 +146,12 @@ mode: once
 w32 0179B980 A07C005C
 
 name: Infinite Health (Test)
+score BLES01882 01.04: 75 1+ 0-
 score BLUS31193 01.04: 50 1+ 1-
 author: vosman
 mode: once
-w32 01789E34 B0BE005A working-val=91210208:1
-w32 018E1340 B0BE005A working-val=3D2002A7:1
+w32 01789E34 B0BE005A working-val=91210208:2
+w32 018E1340 B0BE005A working-val=3D2002A7:2
 
 name: Infinite Ship Health
 author: dron_3
@@ -186,10 +187,10 @@ w32 014E4540 60000000
 w32 014E4544 7C0B0378
 
 name: Money 999999999 After Pickup + Steal
-score BLES01882 01.04: 83 2+ 0-
+score BLES01882 01.04: 88 3+ 0-
 author: bbs.duowan.com/thread-40379327-1-1.html
 mode: once
-w32 01D0BF08 60000000 working-val=3D200216:2
+w32 01D0BF08 60000000 working-val=3D200216:3
 
 name: Items Do Not Decrease Gold
 author: games24.blog.fc2.com/blog-entry-218.html

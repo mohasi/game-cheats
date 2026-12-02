@@ -1,12 +1,13 @@
 # Ryu ga Gotoku Kenzan!
 
 name: Money Max
+score BLJM60064 01.00: 50 1+ 1-
 author: CodeFreak/PS3UserCheat
 mode: once
-w32 10355298 05F5E0FF
+w32 10355298 05F5E0FF working-val=00030CAD:1
 
 name: Experience Max
-score BLJM60064 01.00: 75 1+ 0-
+score BLJM60064 01.00: 83 2+ 0-
 author: CodeFreak/PS3UserCheat
 mode: once
-w32 103529A0 0098967F working-val=00000000:1
+w32 103529A0 0098967F working-val=00000000:1,00032C2D:1
